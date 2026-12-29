@@ -22,17 +22,12 @@ python3 cli/ab_sample_calc.py --baseline-cvr 2.1 --mde-rel 15 --daily-sessions 1
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s cli/tests -v
 ```
 
-## Lite (Free MIT) vs. Complete CRO Audit Pack (2026)
+## Live Remote MCP & Web Audit Desk
 
-| Included | Lite (This Repo — Free MIT) | [Complete CRO Audit Pack (2026)](https://windseed.app/shopify-cro-kit) |
-| --- | :---: | :---: |
-| `cro_store_audit.py` + `ab_sample_calc.py` CLIs (stdlib Python) | Yes | Yes |
-| Offline test fixtures + unit tests | Yes | Yes |
-| Funnel checklist items | 20 starter checks | **150 checks across 9 funnel tracks** |
-| Pre-scored ICE A/B test backlog + changelog CSV | — | Yes (20 experiments + changelog) |
-| Offline interactive HTML workbook + built-in lift calculator | — | Yes (per-store auto-save + CSV export) |
-| 8 copy-paste production templates (Liquid free-shipping bar, sticky mobile ATC, JSON-LD, 3-email recovery, PDP wireframe, client summary) | — | Yes |
-| Instant ZIP delivery (no account wall) | Git clone | **[$21.75 launch ($29 regular w/ `WELCOME25`)](https://windseed.app/shopify-cro-kit)** |
+Connect Shopify CRO checks directly inside Claude Code / Cursor without installing anything locally:
+
+- **Free Remote MCP Server (no API key)**: https://mcp.windtask.com/ (`https://mcp.windtask.com/mcp`)
+- **Automated SaaS Audit & Teardown Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=shopify_cro_cli_lite
 
 > Informational optimization reference tooling only. Stage all theme and checkout changes before publishing live.
 
